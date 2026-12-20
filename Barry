@@ -1,1 +1,13 @@
-Set up Railway for this project. Follow the instructions at https://railway.com/agents
+barry-gps-24h/
+│
+├── package.json
+├── server.js
+├── README.md
+├── .env.example
+│
+└── public/
+    ├── index.html
+    ├── style.css
+    ├── admin.js
+    ├── share.html
+    └── share.js
